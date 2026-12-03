@@ -1,5 +1,7 @@
 # Git and GitHub: A Beginner's Guide
 
+**English** | [فارسی](README-fa.md)
+
 ## 1. Imagine Having a Time Machine for Your Work
 
 Think about some situations in everyday life.
